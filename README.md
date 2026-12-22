@@ -59,4 +59,4 @@ Collection of my mods for RimWorld
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SYRMoreSlaves?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3361231919) | traders, slaves
+[![Image](https://img.shields.io/github/v/release/emipa606/SYRMoreSlaves?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3361231919) | slaves, traders
